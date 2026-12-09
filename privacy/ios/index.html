@@ -1,51 +1,174 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="no-referrer">
-<title>Zapli for iPhone privacy policy</title>
-<style>
-:root { color-scheme: light dark; --bg: #fbfaff; --fg: #1b1b21; --muted: #46464f; --accent: #3a37d6; }
-@media (prefers-color-scheme: dark) { :root { --bg: #131318; --fg: #e5e1e9; --muted: #c7c5d0; --accent: #c0c1ff; } }
-body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 44rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
-h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .5rem; color: var(--accent); }
-h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
-li { margin: .4rem 0; }
-strong { font-weight: 650; }
-a { color: var(--accent); }
-</style>
-</head>
-<body>
-<main>
-<h1>Privacy policy</h1>
-<p>Last updated: 1 November 2026</p>
-<p>This privacy policy covers the iPhone app Zapli (dev.anyapp.preview), distributed by SynapTech s. r. o. (“we”). For any privacy question, write to the feedback email address shown for Zapli in TestFlight.</p>
-<p><strong>In short: Zapli does not collect, send or share your data. It stays on your iPhone unless you share it yourself, and we never receive it.</strong></p>
-<h2>What Zapli does</h2>
-<p>Zapli installs and runs small tools: the ones that come with it, such as a to-do list, a water log, a blood pressure log, an expense tracker, loyalty cards and three games, and the ones you import: a file you pick in the Files app, or text you paste. It reads the clipboard only when you tap Paste, and installs nothing until you tap Install.</p>
-<h2>Your data is kept on your iPhone</h2>
-<p>The tools and everything you enter in them are stored in Zapli’s private storage on your iPhone. That can be sensitive data, such as your blood pressure readings, what you spend or your loyalty card numbers. We never receive any of it. Zapli keeps this data out of your iPhone’s iCloud and computer backups, so it does not move to a new phone. Zapli has no code of its own that connects to the internet, and it contains no advertising, analytics, tracking or crash-reporting code.</p>
-<h2>Tools with their own code</h2>
-<p>A tool that contains its own code runs in a web view of its own, with its data kept apart from every other tool. A tool you import runs in WebKit’s Lockdown Mode, where it cannot reach the internet. If you switch an imported tool to Full speed, Zapli warns you first: in that mode it cannot fully stop that tool from reaching the internet, so the tool could send what it stores or what you type into it. Tools that come with Zapli run at full speed; they contain no code that connects to the internet.</p>
-<h2>Permissions</h2>
-<p>Zapli uses Face ID or your passcode only to unlock a tool you protect with a lock. iOS tells Zapli only whether unlocking succeeded; Zapli never receives biometric data. Zapli asks for no other permission: no camera, photos, location, contacts or notifications.</p>
-<h2>When data leaves Zapli</h2>
-<p>When you choose it: when you copy something from a tool, or share something through iOS’s share sheet from a tool at Full speed. Your data then goes to the app or service you chose, under its own terms; we are not involved and receive nothing.</p>
-<h2>TestFlight and Apple</h2>
-<p>Zapli reaches you through Apple’s TestFlight, and Apple processes data under its own privacy policy. We see in App Store Connect the testers’ names and email addresses, and the usage and crash information Apple provides to developers, with any screenshots and comments you send as feedback. We use them only to run the test and fix problems.</p>
-<h2>Retention and deletion</h2>
-<p>Data in Zapli stays on your iPhone until you delete it: deleting a tool in Zapli deletes its data, and deleting Zapli from your iPhone deletes everything in its private storage. We hold no copy, so there is nothing for us to delete. We remove your email address from the testers list when the test ends or when you ask us.</p>
-<h2>Security</h2>
-<p>The data is kept in Zapli’s private storage, protected by iOS’s app sandbox; other apps on your iPhone cannot read it. The tools in Zapli are kept apart from each other, and none of them can use your iPhone’s features through Zapli.</p>
-<h2>Children</h2>
-<p>Zapli is not directed at children.</p>
-<h2>Changes</h2>
-<p>If this policy changes, Zapli shows the new version here, and we publish it on our policy’s web page, each with a new date.</p>
-<h2>Contact</h2>
-<p>Write to SynapTech s. r. o. at the feedback email address shown for Zapli in TestFlight.</p>
-</main>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+        />
+        <meta name="referrer" content="no-referrer" />
+        <meta name="color-scheme" content="light dark" />
+        <title>Zapli for iPhone: privacy policy</title>
+        <style>
+            body {
+                font-family: -apple-system, system-ui, sans-serif;
+                line-height: 1.5;
+                max-width: 42rem;
+                margin: 0 auto;
+                padding: 1.5rem 1rem 3rem;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+            h2 {
+                font-size: 1.15rem;
+                margin-top: 1.8rem;
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <h1>Privacy policy</h1>
+            <p>Last updated: 9 December 2026</p>
+            <p>
+                This privacy policy covers the iPhone app Zapli (dev.zapli), distributed by SynapTech s. r. o. (“we”).
+                For any privacy question, write to the email address on Zapli’s support page, which Zapli’s App Store
+                page links to.
+            </p>
+            <p>
+                <strong
+                    >In short: Zapli does not collect, send or share your data. What you keep in it stays on your iPhone
+                    unless you share it yourself, and we never receive it. Zapli goes online only to fetch the Zapli
+                    library’s tools, their new versions and their screenshots from GitHub.</strong
+                >
+            </p>
+            <h2>What Zapli does</h2>
+            <p>
+                Zapli installs and runs small tools: the ones from the Zapli library, such as card games, puzzles, a
+                to-do list, a water log, a blood pressure log, an expense tracker, notes and loyalty cards, and the ones
+                you import: a file you pick in the Files app, or text you paste. It reads the clipboard only when you
+                tap Paste, reads only what you give it this way, and installs no new tool until you tap Install. It also
+                checks the Zapli library for new tools and new versions: each time you open Zapli, at most once every 10
+                minutes, and when you tap Check now. A new version of a library tool you installed is applied by itself
+                when it asks for nothing new; otherwise it is not applied, and the version you have keeps working. The
+                check is on from the first time you open Zapli; you can turn the automatic check off with Check for
+                library updates, at the foot of Zapli tools.
+            </p>
+            <h2>Your data is kept on your iPhone</h2>
+            <p>
+                The tools and everything you enter in them are stored in Zapli’s private storage on your iPhone. That
+                can be sensitive data, such as your blood pressure readings, what you spend, your notes, your loyalty
+                card numbers or your photos. When a tool asks for a photo or a file, you take the photo with the camera
+                or pick it in iOS’s own photo picker or the Files app, and the tool receives only what you choose: Zapli
+                needs no permission to read your photo library for this. We never receive any of it. Zapli keeps this
+                data out of your iPhone’s iCloud and computer backups, so it does not move to a new phone.
+            </p>
+            <h2>The internet</h2>
+            <p>
+                Zapli uses the internet only for the Zapli library. To check it, Zapli downloads the list of the
+                library’s tools, signed by us, and the tools’ files from GitHub (raw.githubusercontent.com) over an
+                encrypted connection. It sends none of your data, no cookies and nothing that identifies you or your
+                iPhone. Like any website, GitHub sees your iPhone’s internet address (IP address), the time and which
+                files are fetched, and handles them under GitHub’s privacy statement; the DNS service your iPhone uses
+                sees the name raw.githubusercontent.com. When you open the page of a library tool whose screenshots did
+                not come with Zapli, Zapli downloads them from GitHub then, on any network, unless your iPhone still has
+                them from before, so GitHub then also sees which tool’s screenshots your iPhone requests. Some library
+                tools come as several files. Zapli downloads such a tool’s files only when you install it, or when one
+                you installed gets a new version, so GitHub then also sees which tool’s files your iPhone requests. When
+                you install such a tool on mobile data or in Low Data Mode and its files need more than 5 MB, Zapli asks
+                you first. New versions of such tools download by themselves only on a network that iOS marks neither as
+                expensive nor as in Low Data Mode, such as most Wi-Fi; otherwise they wait for such a network. The tools
+                themselves cannot connect to the internet through Zapli.
+            </p>
+            <h2>Tools with their own code</h2>
+            <p>
+                A tool that contains its own code runs in a web view of its own, which loads only that tool’s files,
+                with its data kept apart from every other tool. A tool you import runs in WebKit’s Lockdown Mode, where
+                it cannot reach the internet. If you switch an imported tool to Full speed, Zapli warns you first: in
+                that mode it cannot fully stop that tool from reaching the internet, so the tool could send what it
+                stores, what you type into it or a photo or file you give it. Tools from the Zapli library run at full
+                speed only when their code contains nothing that reaches for the internet; otherwise they run in
+                Lockdown Mode too.
+            </p>
+            <h2>No ads or tracking</h2>
+            <p>
+                Zapli contains no advertising, analytics, tracking or crash-reporting code, and it shows no ads. You
+                need no account to use it.
+            </p>
+            <h2>Permissions</h2>
+            <p>
+                Zapli asks iOS for these permissions, each only for what is written here; iOS asks you first, and you
+                can refuse, or later turn each off for Zapli in iOS’s Settings. The camera: to scan a barcode or QR code
+                when you start a scan in a tool, and to take a photo when you tap to take one. A scan is analysed on
+                your iPhone, its picture is not kept, and the tool receives only the code’s text; a photo goes only to
+                the tool you took it for. Notifications: to show the reminders your tools set, on time; iOS keeps their
+                text on your iPhone until their time, a tool that holds health or money data shows only a title, and a
+                tool with a lock only its name. Face ID: to unlock a tool you protect with a lock, or your passcode when
+                Face ID is not available; iOS tells Zapli only whether unlocking succeeded, and Zapli never receives
+                biometric data. Zapli asks for no other permission: no access to your photo library, location,
+                microphone or contacts. A photo you pick comes through iOS’s own picker, which needs no permission.
+            </p>
+            <h2>The age check</h2>
+            <p>
+                At each start, Zapli asks iOS whether a law where you live requires an age check. Only where it does,
+                Zapli asks for your age range through Apple’s Declared Age Range: iOS may ask you whether to share it,
+                and shares only an age range, never your date of birth. Zapli uses it only to decide whether you may
+                import tools: importing is off for people under 18 and while iOS has not confirmed that you are 18 or
+                older. Zapli keeps only that outcome on your iPhone, never an age, and sends it nowhere.
+            </p>
+            <h2>Reports and blocks</h2>
+            <p>
+                You can report a tool you imported, with Report a problem on its About page. Zapli then opens an email
+                to us in your mail app, with the tool’s name and a fingerprint of its file (its SHA-256) in the subject,
+                which tells us which file it is but not what it contains; nothing is sent until you send it yourself.
+                You can also block a tool you imported: Zapli deletes it and its data, keeps that fingerprint on your
+                iPhone and refuses the same file if you import it again, until you unblock it. Zapli also refuses the
+                files on a list of fingerprints of harmful files that comes with it; that check happens on your iPhone.
+            </p>
+            <h2>When data leaves Zapli</h2>
+            <p>
+                When you choose it: when you copy something from a tool, share something through iOS’s share sheet, save
+                a file to a place you pick, or send us a report. Your data then goes to the app or service you chose,
+                under its own terms; we are not involved and receive nothing but a report or an email you send us.
+            </p>
+            <h2>The App Store and Apple</h2>
+            <p>
+                Zapli reaches you through Apple’s App Store, and Apple processes data under its own privacy policy. In
+                App Store Connect we see the statistics and crash reports that Apple provides to developers, which come
+                only from iPhones whose owners chose to share analytics with developers. We use them only to fix
+                problems.
+            </p>
+            <h2>Retention and deletion</h2>
+            <p>
+                Data in Zapli stays on your iPhone until you delete it: deleting a tool in Zapli deletes its data, and
+                deleting Zapli from your iPhone deletes everything in its private storage. Files you saved or shared are
+                not deleted with it; delete them where they are. We hold no copy of your data, so there is nothing for
+                us to delete. We keep an email or a report you send us only as long as we need it to answer or act on
+                it, and delete it sooner when you ask us.
+            </p>
+            <h2>Security</h2>
+            <p>
+                The data is kept in Zapli’s private storage, protected by iOS’s app sandbox; other apps on your iPhone
+                cannot read it. The tools in Zapli are kept apart from each other. Scanning codes and reminders are only
+                for tools whose code came inside Zapli itself. A tool you import gets none of your iPhone’s features
+                through Zapli, only a photo you take or a photo or file you pick for it, each time you choose one. Zapli
+                takes a tool or a new version from the library only when the list of tools carries our signature, which
+                Zapli checks on your iPhone with a key built into it, and each file matches that list exactly; otherwise
+                it keeps what it has.
+            </p>
+            <h2>Children</h2>
+            <p>Zapli is not directed at children. On the App Store it is rated 18+.</p>
+            <h2>Changes</h2>
+            <p>
+                If this policy changes, Zapli shows the new version here, and we publish it on our policy’s web page,
+                each with a new date.
+            </p>
+            <h2>Contact</h2>
+            <p>
+                Write to SynapTech s. r. o. at the email address on Zapli’s support page, which Zapli’s App Store page
+                links to.
+            </p>
+        </main>
+    </body>
 </html>
