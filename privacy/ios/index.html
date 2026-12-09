@@ -40,20 +40,21 @@
                 <strong
                     >In short: Zapli does not collect, send or share your data. What you keep in it stays on your iPhone
                     unless you share it yourself, and we never receive it. Zapli goes online only to fetch the Zapli
-                    library’s tools, their new versions and their screenshots from GitHub.</strong
+                    library’s tools, their new versions and their screenshots from GitHub, and to show a public Claude
+                    artifact’s page when you open its link.</strong
                 >
             </p>
             <h2>What Zapli does</h2>
             <p>
                 Zapli installs and runs small tools: the ones from the Zapli library, such as card games, puzzles, a
                 to-do list, a water log, a blood pressure log, an expense tracker, notes and loyalty cards, and the ones
-                you import: a file you pick in the Files app, or text you paste. It reads the clipboard only when you
-                tap Paste, reads only what you give it this way, and installs no new tool until you tap Install. It also
-                checks the Zapli library for new tools and new versions: each time you open Zapli, at most once every 10
-                minutes, and when you tap Check now. A new version of a library tool you installed is applied by itself
-                when it asks for nothing new; otherwise it is not applied, and the version you have keeps working. The
-                check is on from the first time you open Zapli; you can turn the automatic check off with Check for
-                library updates, at the foot of Zapli tools.
+                you import: a file you pick in the Files app, text you paste, or a public Claude artifact whose link you
+                give it. It reads the clipboard only when you tap Paste, reads only what you give it this way, and
+                installs no new tool until you tap Install. It also checks the Zapli library for new tools and new
+                versions: each time you open Zapli, at most once every 10 minutes, and when you tap Check now. A new
+                version of a library tool you installed is applied by itself when it asks for nothing new; otherwise it
+                is not applied, and the version you have keeps working. The check is on from the first time you open
+                Zapli; you can turn the automatic check off with Check for library updates, at the foot of Zapli tools.
             </p>
             <h2>Your data is kept on your iPhone</h2>
             <p>
@@ -66,20 +67,26 @@
             </p>
             <h2>The internet</h2>
             <p>
-                Zapli uses the internet only for the Zapli library. To check it, Zapli downloads the list of the
-                library’s tools, signed by us, and the tools’ files from GitHub (raw.githubusercontent.com) over an
-                encrypted connection. It sends none of your data, no cookies and nothing that identifies you or your
-                iPhone. Like any website, GitHub sees your iPhone’s internet address (IP address), the time and which
-                files are fetched, and handles them under GitHub’s privacy statement; the DNS service your iPhone uses
-                sees the name raw.githubusercontent.com. When you open the page of a library tool whose screenshots did
-                not come with Zapli, Zapli downloads them from GitHub then, on any network, unless your iPhone still has
-                them from before, so GitHub then also sees which tool’s screenshots your iPhone requests. Some library
-                tools come as several files. Zapli downloads such a tool’s files only when you install it, or when one
-                you installed gets a new version, so GitHub then also sees which tool’s files your iPhone requests. When
-                you install such a tool on mobile data or in Low Data Mode and its files need more than 5 MB, Zapli asks
-                you first. New versions of such tools download by themselves only on a network that iOS marks neither as
-                expensive nor as in Low Data Mode, such as most Wi-Fi; otherwise they wait for such a network. The tools
-                themselves cannot connect to the internet through Zapli.
+                Zapli uses the internet for the Zapli library, and to show a public Claude artifact’s page when you open
+                its link. To check the library, Zapli downloads the list of the library’s tools, signed by us, and the
+                tools’ files from GitHub (raw.githubusercontent.com) over an encrypted connection. It sends none of your
+                data, no cookies and nothing that identifies you or your iPhone. Like any website, GitHub sees your
+                iPhone’s internet address (IP address), the time and which files are fetched, and handles them under
+                GitHub’s privacy statement; the DNS service your iPhone uses sees the name raw.githubusercontent.com.
+                When you open the page of a library tool whose screenshots did not come with Zapli, Zapli downloads them
+                from GitHub then, on any network, unless your iPhone still has them from before, so GitHub then also
+                sees which tool’s screenshots your iPhone requests. Some library tools come as several files. Zapli
+                downloads such a tool’s files only when you install it, or when one you installed gets a new version, so
+                GitHub then also sees which tool’s files your iPhone requests. When you install such a tool on mobile
+                data or in Low Data Mode and its files need more than 5 MB, Zapli asks you first. New versions of such
+                tools download by themselves only on a network that iOS marks neither as expensive nor as in Low Data
+                Mode, such as most Wi-Fi; otherwise they wait for such a network. When you open a link to a public
+                Claude artifact and tap Open, Zapli shows Claude’s page for it in a browser view of its own, as a
+                browser would: your iPhone then connects to claude.ai, to Cloudflare and to the other sites that page
+                uses, which see your iPhone’s internet address and what a browser sends them, under their own privacy
+                policies. That page runs its own code there, which reaches none of your tools or data. Zapli reads the
+                tool’s code from it only when you tap Import this tool, and the view keeps no cookies or website data
+                once it closes. The tools themselves cannot connect to the internet through Zapli.
             </p>
             <h2>Tools with their own code</h2>
             <p>
