@@ -30,7 +30,7 @@
     <body>
         <main>
             <h1>Privacy policy</h1>
-            <p>Last updated: 22 December 2026</p>
+            <p>Last updated: 31 December 2026</p>
             <p>
                 This privacy policy covers the iPhone app Zapli (dev.zapli), distributed by SynapTech s. r. o. (“we”).
                 For any privacy question, write to the email address on Zapli’s support page, which Zapli’s App Store
@@ -39,11 +39,14 @@
             <p>
                 <strong
                     >We never receive your tool records, photos or songs. Zapli goes online only to fetch the Zapli
-                    library’s tools, their new versions and their screenshots from our own address,
-                    zapli-library.nottracked.app, or from GitHub, and to show a public Claude artifact’s page when you
-                    open its link. Requests to our address are kept on record for about a month, with your iPhone’s
-                    internet address. We use this to send the files, to protect the service and to count downloads,
-                    never to find out who you are. An imported tool at Full speed may make its own connections.</strong
+                    library’s tools, their new versions, screenshots and short clips from our own address,
+                    zapli-library.nottracked.app, or from GitHub, to ask Apple’s App Store about prices and your
+                    purchases in Zapli, to show a public Claude artifact’s page when you open its link and, only if you
+                    say yes to it, to tell us once a week which games you play and roughly how much. Requests to our
+                    address are kept on record for about a month, with your iPhone’s internet address. We use this to
+                    send the files, to protect the service, to count downloads and phones and, if you said yes, to see
+                    which games people play, never to find out who you are. An imported tool at Full speed may make its
+                    own connections.</strong
                 >
             </p>
             <h2>What Zapli does</h2>
@@ -52,12 +55,13 @@
                 can also import a file you pick in the Files app, text you paste, or a public Claude artifact whose link
                 you give it. Zapli reads the clipboard only when you tap Paste. You decide what to install. Zapli checks
                 the library for new tools and versions each time you open it, at most once every 10 minutes, and when
-                you pull down at the top of Zapli tools or tap Check now. Most updates install automatically. One that
-                asks for something like your files, or would delete data, does not install, and you keep the version you
-                have. If a tool keeps health data, Zapli asks you before it updates. An update can add vibration without
-                asking. Zapli asks you before a tool first uses the camera or the microphone. The check is on from the
-                first time you open Zapli. You can turn the automatic check off with Check for library updates, in
-                Zapli’s Settings.
+                you pull down at the top of Zapli tools or tap Check now. If there is no internet when you open Zapli,
+                it checks once the internet is back, if Zapli is still open. Most updates install automatically. One
+                that asks for something like your files, or would delete data, waits until you tap Update and agree.
+                Until then, you keep the version you have. If a tool keeps health data, Zapli asks you before it
+                updates. An update can add vibration without asking. Zapli asks you before a tool first uses the camera
+                or the microphone. The check is on from the first time you open Zapli. You can turn the automatic check
+                off with Check for library updates, in Zapli’s Settings.
             </p>
             <h2>Your data on your iPhone</h2>
             <p>
@@ -69,53 +73,100 @@
             </p>
             <h2>The internet</h2>
             <p>
-                Zapli uses the internet for the Zapli library, and to show a public Claude artifact’s page when you open
-                its link. The library’s files come from our own address, zapli-library.nottracked.app. Cloudflare, an
-                internet company, stores them for us and sends them to your iPhone. When that address fails or takes too
-                long, or its list of tools is at least 30 days old, Zapli also asks GitHub (raw.githubusercontent.com),
-                a website that also has a copy of the library, though not always the newest. To check the library, Zapli
-                downloads the list of the library’s tools, signed by us, and the tools’ files over an encrypted
-                connection. It sends nothing you keep in Zapli, no cookies and no ID for you or your iPhone. A request
-                to our address says which version of Zapli is asking; one to GitHub says only that it comes from Zapli.
-                Whichever company Zapli asks, Cloudflare or GitHub, sees your iPhone’s internet address (IP address),
-                the time and which files Zapli asks for, as any website does. Cloudflare handles this for us, as its
-                privacy policy describes; GitHub handles it under its own privacy statement. The service that looks up
-                internet addresses for your iPhone (DNS) sees the name zapli-library.nottracked.app or
-                raw.githubusercontent.com. When you open the page of a library tool whose screenshots did not come with
-                Zapli, Zapli downloads them then, on any network, unless your iPhone still has them from before, so
-                Cloudflare or GitHub then also sees which tool’s screenshots your iPhone requests. Some library tools
-                come as several files. Zapli downloads such a tool’s files only when you install it, or when one you
-                installed gets a new version, so Cloudflare or GitHub then also sees which tool’s files your iPhone
-                requests. When you install such a tool on mobile data or in Low Data Mode and its files need more than 5
-                MB, Zapli asks you first. A new version of such a tool downloads by itself when its files need at most 5
-                MB, also on mobile data, but never in Low Data Mode. A larger one downloads by itself only on a network
-                that iOS marks neither as expensive nor as in Low Data Mode, such as most Wi-Fi, and otherwise waits for
-                such a network. The 5 MB limit applies to each tool on each attempt. When you return to Zapli, pull down
-                at the top of Zapli tools or tap Check now, it can retry waiting downloads, even if you turned off
-                automatic checks. Several tools or repeated attempts can use more than 5 MB in total. When you open a
-                link to a public Claude artifact and tap Open, Zapli shows Claude’s page for it in a browser view of its
-                own, as a browser would. Your iPhone then connects to claude.ai, to Cloudflare and to the other sites
-                that page uses, which see your iPhone’s internet address and what a browser sends them, under their own
-                privacy policies. That page runs its own code there, which reaches none of your tools or data. Zapli
-                reads the tool’s code from it only when you tap Import this tool, and the view keeps no cookies or
-                website data once it closes.
+                Zapli uses the internet for the Zapli library, to ask Apple’s App Store about prices and your purchases
+                in Zapli, to show a public Claude artifact’s page when you open its link and, only if you say yes to it,
+                to tell us what you play (see What you play below). The library’s files come from our own address,
+                zapli-library.nottracked.app. Cloudflare, an internet company, stores them for us and sends them to your
+                iPhone. When that address fails or takes too long, or its list of tools is at least 30 days old, Zapli
+                also asks GitHub (raw.githubusercontent.com), a website that also has a copy of the library, though not
+                always the newest. The extra games, which are part of Zapli Plus, have a signed list of their own. That
+                list and the games’ files come only from our own address. To check the library, Zapli downloads the list
+                of the library’s tools, signed by us, and the tools’ files over an encrypted connection. It sends
+                nothing you keep in Zapli, no cookies and no ID for you or your iPhone. A request to our address says
+                which version of Zapli is asking; one to GitHub says only that it comes from Zapli. Whichever company
+                Zapli asks, Cloudflare or GitHub, sees your iPhone’s internet address (IP address), the time and which
+                files Zapli asks for, as any website does. Cloudflare handles this for us, as its privacy policy
+                describes; GitHub handles it under its own privacy statement. The service that looks up internet
+                addresses for your iPhone (DNS) sees the name zapli-library.nottracked.app or raw.githubusercontent.com.
+                When you open the page of a library tool, Zapli downloads its screenshots, on any network, unless they
+                came with Zapli or your iPhone still has them from before, so Cloudflare or GitHub then also sees which
+                tool’s screenshots your iPhone requests. A tool’s clip then downloads by itself only on a network that
+                iOS marks neither as expensive nor as in Low Data Mode, such as most Wi-Fi, otherwise when you tap it.
+                While Check for library updates is on, and only on such a network, Zapli also downloads ahead of time
+                the first screenshot of each extra game, once Zapli tools shows the games, and the pictures and clips of
+                the newest What’s new. When you open the page of all extra games, or one of their clips over the whole
+                screen, Zapli downloads a screenshot of each of these games that your iPhone does not have yet, on any
+                network. Once you tap play to download one of their clips, the others also download as you reach them,
+                on any network. This stops while the clips are paused and when you close the page. Zapli’s home is
+                different: there their clips download like those of the other tools, as described below, and if you have
+                Zapli Plus, the extra games’ clips come more often. In that case Zapli may also download, under the same
+                conditions, a clip and a picture of one extra game you have not installed, for the next time you open
+                Zapli. Cloudflare or GitHub sees which tool’s clip your iPhone requests. A tool can have screenshots or
+                clips in several languages. Zapli then asks for those in the language you chose for Zapli, or else in
+                your iPhone’s, so Cloudflare or GitHub can tell which language that is. Zapli’s home shows short clips
+                of the library’s tools. Zapli downloads the clip you see and the next two by itself, each with a
+                picture, only on a network that iOS marks neither as expensive nor as in Low Data Mode and while Check
+                for library updates is on. In that case it also downloads clips and pictures of up to two games you
+                opened last, for the next time you open Zapli, so Cloudflare or GitHub may be able to tell which games
+                those are. Otherwise it downloads a clip when you tap it. Which clips come next depends on chance and on
+                what you saw and opened before, so they differ from iPhone to iPhone. Cloudflare or GitHub sees which
+                clips your iPhone requests, and when. Up to 60 MB of downloaded clips stay on your iPhone. Zapli also
+                keeps a list there of the clips you saw and the tools you opened last, even after you delete a tool. The
+                list is in no backup, and we never receive it. Some library tools come as several files. Zapli downloads
+                such a tool’s files only when you install it, or when one you installed gets a new version, so
+                Cloudflare or GitHub then also sees which tool’s files your iPhone requests. When you install such a
+                tool on mobile data or in Low Data Mode and its files need more than 5 MB, Zapli asks you first. A new
+                version of such a tool downloads by itself when its files need at most 5 MB, also on mobile data, but
+                never in Low Data Mode. A larger one downloads by itself only on a network that iOS marks neither as
+                expensive nor as in Low Data Mode, such as most Wi-Fi, and otherwise waits for such a network. The 5 MB
+                limit applies to each tool on each attempt. When you return to Zapli, pull down at the top of Zapli
+                tools or tap Check now, it can retry waiting downloads, even if you turned off automatic checks. Several
+                tools or repeated attempts can use more than 5 MB in total. When you open Zapli or return to it, it asks
+                Apple’s App Store what you have bought in Zapli and for the current prices, even if you never buy
+                anything. When you open a link to a public Claude artifact and tap Open, Zapli shows Claude’s page for
+                it in a browser view of its own, as a browser would. Your iPhone then connects to claude.ai, to
+                Cloudflare and to the other sites that page uses, which see your iPhone’s internet address and what a
+                browser sends them, under their own privacy policies. That page runs its own code there, which reaches
+                none of your tools or data. Zapli reads the tool’s code from it only when you tap Import this tool, and
+                the view keeps no cookies or website data once it closes.
             </p>
             <h2>Records of library requests</h2>
             <p>
                 Cloudflare keeps records of the requests to our address for about a month, and we can look at them
                 there. A record shows your iPhone’s internet address, the time, the file and Zapli’s version. We use
-                this information for three things only: to send the files, to protect the service from attacks and
-                misuse, and to count how often each tool is downloaded and which versions of Zapli are in use. We do not
-                use it to find out who or where anybody is. We build no profiles from it, and we never sell it.
-                Cloudflare can also work out the country from your iPhone’s internet address; we do not use that. We
-                make no copies of these records. We, SynapTech s. r. o., are responsible for them. The law allows this
-                because we have a fair reason: to run the library, keep it safe and see what is used (a “legitimate
-                interest”, Article 6(1)(f) of the GDPR, the EU’s data protection law). Cloudflare works for us and is a
-                US company, so the records may be processed in the United States; it takes part in the EU–US Data
-                Privacy Framework, a set of rules for protecting such data. You have the right to ask us what a record
-                says about you, to ask us to correct it, delete it or limit its use, and to object to our using it:
-                write to the email address on Zapli’s support page. You can also complain to the data protection
-                authority of your country.
+                this information to send the files, to protect the service from attacks and misuse, and to count how
+                often each tool is downloaded or updated and about how many iPhones use which version of Zapli. If you
+                said yes to it, we also use it to see which games people play (see What you play below), and we use it
+                for nothing else. We count the files sent, not the internet addresses. We do not use it to find out who
+                or where anybody is. We build no profiles from it, and we never sell it. Cloudflare can also work out
+                the country from your iPhone’s internet address; we do not use that. We make no copies of these records.
+                We, SynapTech s. r. o., are responsible for them. Except for what you play, which we get only if you
+                agree (see What you play below), the law allows this because we have a fair reason: to run the library,
+                keep it safe and see what is used (a “legitimate interest”, Article 6(1)(f) of the GDPR, the EU’s data
+                protection law). Cloudflare works for us and is a US company, so the records may be processed in the
+                United States; it takes part in the EU–US Data Privacy Framework, a set of rules for protecting such
+                data. You have the right to ask us what a record says about you, to ask us to correct it, delete it or
+                limit its use, and to object to our using it: write to the email address on Zapli’s support page. You
+                can also complain to the data protection authority of your country.
+            </p>
+            <h2>What you play</h2>
+            <p>
+                If you say yes, Zapli also tells us what you play. It asks you once, and you can turn this on or off at
+                any time with Help improve the games in Zapli’s Settings. For this, Zapli counts only how many times you
+                opened a game of the library before you say yes, up to three, to know when to ask. While it is on, your
+                iPhone counts how you play the games of the Zapli library. At most once a week, together with a library
+                check, Zapli then sends our own address, zapli-library.nottracked.app, one short line for each game you
+                played: the game’s name, roughly how many times you opened it and how many of those were under a minute,
+                how long you played and on how many days, and how many weeks ago Zapli was installed. One more line says
+                on how many days you opened Zapli and, again, how many weeks ago it was installed. The lines hold no
+                name, no account and no ID, and they never go to GitHub. A week that could not be sent waits on your
+                iPhone for up to four weeks. We count only games of the library: none of its other tools, and nothing
+                you added yourself. Cloudflare keeps each line in the records described above, with your iPhone’s
+                internet address, the time and Zapli’s version, for about a month. We use the lines only to see which
+                games people play and which they soon leave. The law allows this because you agreed to it (“consent”,
+                Article 6(1)(a) of the GDPR). Zapli works the same whether you say yes or no. When you turn it off,
+                Zapli sends no more lines and at once deletes what your iPhone counted; lines it sent before are deleted
+                with the records, after about a month. Zapli keeps what your iPhone counts out of backups.
             </p>
             <h2>Tools with their own code</h2>
             <p>
@@ -127,8 +178,8 @@
             </p>
             <h2>No ads or tracking</h2>
             <p>
-                Zapli contains no advertising, tracking or crash-reporting code, and it shows no ads. You need no
-                account to use it.
+                Zapli contains no advertising, tracking or crash-reporting code, and it shows no ads. Zapli counts what
+                you play only if you say yes (see What you play above). You need no account to use it.
             </p>
             <h2>Backups</h2>
             <p>
@@ -136,39 +187,45 @@
                 You save it where you choose, such as in iCloud Drive or On My iPhone. We never receive it, and the app
                 or service you save it with handles it under its own terms. Zapli makes no backups by itself. A backup
                 has no password, so anyone who has the file can read what is in it. It leaves out fields a tool marks as
-                private, what web tools keep in their own web view, your purchase and your permission choices. Zapli
-                keeps its own temporary copy of a backup only while it makes or restores one. When you use Restore from
-                a backup, each tool starts with fresh permissions, like a newly installed one. Imported tools go through
-                the same checks as any import and come back without Full speed. A tool from the Zapli library comes back
-                as the library’s own copy, so Zapli may first check the library or download that tool’s files.
+                private, what web tools keep in their own web view, your purchases and your permission choices. A game
+                can keep in its own data whether you had Zapli Plus. Zapli keeps its own temporary copy of a backup only
+                while it makes or restores one. When you use Restore from a backup, each tool starts with fresh
+                permissions, like a newly installed one. Imported tools go through the same checks as any import and
+                come back without Full speed. A tool from the Zapli library comes back as the library’s own copy, so
+                Zapli may first check the library or download that tool’s files.
             </p>
             <h2>Permissions for each tool</h2>
             <p>
                 For camera and microphone access, notifications and music, iOS grants these permissions to Zapli as a
                 whole. You can change them in iPhone Settings. Zapli asks separately before a library tool can use a
                 protected feature. Imported tools can’t use Zapli’s phone services, even with an earlier approval. An
-                imported web tool can ask to receive files you choose in Files. Your choice applies only to that copy
-                and version. A separate copy or a changed version needs its own permission. Open Tool permissions to
-                choose Ask, Allow for this version or Don’t allow. Zapli stores your choices on your iPhone and can show
-                when a tool last used a feature. Zapli requests no access to your photo library, location or contacts.
+                imported web tool can ask to receive files you choose in Files. Your choice applies only to that copy of
+                the tool. For a library tool it stays after an update. If the update changes a permission, you choose
+                again. For a tool you imported, Zapli asks again for each new version. You can change your choices in
+                Tool permissions. Zapli stores your choices on your iPhone and can show when a tool last used a feature.
+                Zapli requests no access to your photo library, location or contacts.
             </p>
             <h2>Camera, pictures and files</h2>
             <p>
                 Zapli uses the camera to scan a barcode or QR code or to take a photo. When you scan with the camera,
                 the tool receives only the code’s text and format. Zapli processes the scan on your iPhone and discards
                 the camera image. When you take a photo for a tool or choose pictures or files in the system picker, the
-                tool can read and keep what you select. You can also choose a photo for a tool’s icon.
+                tool can read and keep what you select. When you open a PDF from another app with Zapli, Zapli copies it
+                for the library tool that opens PDFs, and that tool can read and keep the copy. A library tool can also
+                save your changes into a file you opened in it, when you tap in the tool, without asking you again. Tool
+                permissions shows how many such files there are and lets you end it. You can also choose a photo for a
+                tool’s icon.
             </p>
             <h2>Microphone and motion sensors</h2>
             <p>
                 A tool from the Zapli library can ask to use the microphone, for example for a voice note or a tuner, or
                 the motion sensors, to react to how you tilt, turn or move your iPhone, for example in a game you steer
-                by tilting. Zapli asks you before a tool can use either, for each tool and version, and for the
-                microphone iOS asks as well. Imported tools can use neither. A tool can use them only while it is open
-                on screen, and Zapli gives it sound only, never video. Only a tool at Full speed can use the microphone,
-                and a library tool runs at Full speed only when Zapli’s code check finds no network use. Zapli itself
-                does not store or send the sound or the readings. What a tool keeps of them, such as a recording you
-                save in it, is that tool’s data on your iPhone.
+                by tilting. Zapli asks you before a tool first uses either, and for the microphone iOS asks as well.
+                Imported tools can use neither. A tool can use them only while it is open on screen, and Zapli gives it
+                sound only, never video. Only a tool at Full speed can use the microphone, and a library tool runs at
+                Full speed only when Zapli’s code check finds no network use. Zapli itself does not store or send the
+                sound or the readings. What a tool keeps of them, such as a recording you save in it, is that tool’s
+                data on your iPhone.
             </p>
             <h2>Music</h2>
             <p>
@@ -217,16 +274,24 @@
             </p>
             <h2>When data leaves Zapli</h2>
             <p>
-                You decide whether to let a tool copy text to your system clipboard, open the iOS share sheet or save a
-                file to a place you pick. A tool with clipboard access can replace text you copied. Shared items and
-                saved files go to the app or service you chose, under its own terms. We receive reports and messages you
-                choose to send us.
+                Zapli asks you before a library tool can copy text to your clipboard, open the iOS share sheet or save a
+                file to a place you pick. A web tool you imported can copy text after a tap in it and, at Full speed,
+                open the share sheet, without Zapli asking you. What a tool copies replaces the text you copied before.
+                Shared items and saved files go to the app or service you chose, under its own terms. We receive reports
+                and messages you choose to send us. If you said yes to it, Zapli also tells us once a week what you play
+                (see What you play above).
             </p>
             <h2>The App Store and Apple</h2>
             <p>
-                Apple distributes Zapli and handles purchases and restores through the App Store. Zapli keeps the unlock
-                status on your iPhone. Apple processes data under its own privacy policy. We use the statistics and
-                crash reports Apple makes available through App Store Connect to fix problems.
+                Apple distributes Zapli and handles purchases and restores through the App Store. Zapli keeps on your
+                iPhone whether you bought unlimited custom tools. For Zapli Plus, the extra games, it keeps what you
+                bought and when, the end of a year you have paid for, whether it renews, has ended or was refunded,
+                whether a payment failed, and when the App Store last confirmed it or first stopped listing it. While a
+                purchase is not complete, it keeps a note of it, to ask the App Store again. It keeps no price, order
+                number or account, and sends none of this to us. Only if you say yes does Zapli send us roughly how long
+                you play, extra games included (see What you play above). Apple processes data under its own privacy
+                policy. We use the statistics and crash reports Apple makes available through App Store Connect to fix
+                problems.
             </p>
             <h2>Retention and deletion</h2>
             <p>
@@ -254,7 +319,8 @@
             <h2>Contact</h2>
             <p>
                 Write to SynapTech s. r. o. at the email address on Zapli’s support page, which Zapli’s App Store page
-                links to.
+                links to. In Zapli’s Settings, Contact us opens an email draft. Zapli fills in only our address, the
+                subject “Zapli” and Zapli’s version, and you see it all before you send it.
             </p>
         </main>
     </body>
